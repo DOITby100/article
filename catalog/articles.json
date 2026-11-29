@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 91,
-  "last_content_date": "2026-11-28",
-  "content_revision": "fb7ce46c97e26d37b1027a804a04246573a831735f1aed86c17bc3c1f118fa98",
+  "article_count": 92,
+  "last_content_date": "2026-11-29",
+  "content_revision": "373e4743f18cef69bd81735851f63c1c61c3415f2afac7599dcfe25c2010c995",
   "articles": [
     {
       "id": 22,
@@ -4409,6 +4409,56 @@
           "balance",
           "coordination",
           "recovery-capacity"
+        ]
+      }
+    },
+    {
+      "id": 118,
+      "stable_id": "beyond100-118",
+      "series": "超越百岁",
+      "title": "菜没多买，换成一只手拎，为什么腰更累？",
+      "content_date": "2026-11-29",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？.md",
+      "summary_path": "platforms/wechat/articles/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？_公众号摘要.md",
+      "summary": "同样一袋菜，换成一只手拎，增加的不是重量，而是躯干必须抵消的侧向力矩。观察贴近身体、分到两侧后，侧偏、换手、步幅和呼吸是否改善，能帮助判断该先改距离、分配还是总行程；更累不等于已经受伤。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？_插图01_对照·同重量不同侧向力矩.jpg",
+        "platforms/wechat/articles/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？_插图02_机制·距离改变侧向任务.jpg",
+        "platforms/wechat/articles/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？/20261129_第118篇_菜没多买，换成一只手拎，为什么腰更累？_插图03_概念·三种结果不能画等号.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "movement-patterns",
+        "dimensions": [
+          "structure",
+          "function"
+        ],
+        "decision_stages": [
+          "red-flags",
+          "movement",
+          "load",
+          "review"
+        ],
+        "body_regions": [
+          "core-trunk",
+          "pelvis-hip",
+          "whole-body"
+        ],
+        "movement_tasks": [
+          "walking",
+          "single-leg",
+          "carry"
+        ],
+        "capacities": [
+          "strength",
+          "stability",
+          "balance",
+          "coordination"
         ]
       }
     }

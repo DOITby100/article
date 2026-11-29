@@ -2468,6 +2468,35 @@
         "coordination",
         "recovery-capacity"
       ]
+    },
+    "118": {
+      "primary_category": "movement-patterns",
+      "dimensions": [
+        "structure",
+        "function"
+      ],
+      "decision_stages": [
+        "red-flags",
+        "movement",
+        "load",
+        "review"
+      ],
+      "body_regions": [
+        "core-trunk",
+        "pelvis-hip",
+        "whole-body"
+      ],
+      "movement_tasks": [
+        "walking",
+        "single-leg",
+        "carry"
+      ],
+      "capacities": [
+        "strength",
+        "stability",
+        "balance",
+        "coordination"
+      ]
     }
   }
 }
