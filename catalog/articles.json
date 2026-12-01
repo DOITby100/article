@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 92,
-  "last_content_date": "2026-11-29",
-  "content_revision": "373e4743f18cef69bd81735851f63c1c61c3415f2afac7599dcfe25c2010c995",
+  "article_count": 93,
+  "last_content_date": "2026-12-01",
+  "content_revision": "674c7ddfa014720a898d67d4af74a6200603260db00ccce4e151d495fcea0265",
   "articles": [
     {
       "id": 22,
@@ -4459,6 +4459,52 @@
           "stability",
           "balance",
           "coordination"
+        ]
+      }
+    },
+    {
+      "id": 120,
+      "stable_id": "beyond100-120",
+      "series": "超越百岁",
+      "title": "益生菌能留住骨量？同一菌株，两次人体试验的结果不同",
+      "content_date": "2026-12-01",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同.md",
+      "summary_path": "platforms/wechat/articles/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同_公众号摘要.md",
+      "summary": "一次人体试验看到小幅骨量信号，不等于同一菌株换个人群仍然有效。把研究对象、随访时间和测量结局放回原位，才能分清补充剂的研究线索与真正的骨折风险管理，避免用一次阳性结果替代长期决策。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同_插图01_对照·同菌株不同试验条件.jpg",
+        "platforms/wechat/articles/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同_插图02_机制·跨试验差异不能锁定原因.jpg",
+        "platforms/wechat/articles/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同/20261201_第120篇_益生菌能留住骨量？同一菌株，两次人体试验的结果不同_插图03_路径·骨量信号到骨折决策.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "evidence-myths",
+        "dimensions": [
+          "structure",
+          "function"
+        ],
+        "decision_stages": [
+          "red-flags",
+          "foundation",
+          "load",
+          "review"
+        ],
+        "body_regions": [
+          "whole-body"
+        ],
+        "movement_tasks": [
+          "standing",
+          "walking"
+        ],
+        "capacities": [
+          "strength",
+          "balance",
+          "recovery-capacity"
         ]
       }
     }
