@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 93,
-  "last_content_date": "2026-12-01",
-  "content_revision": "674c7ddfa014720a898d67d4af74a6200603260db00ccce4e151d495fcea0265",
+  "article_count": 94,
+  "last_content_date": "2026-12-02",
+  "content_revision": "8ec5845f2ca4731c2736ce27c1ee49c749484567de7184f3bbca0d9000c31c8f",
   "articles": [
     {
       "id": 22,
@@ -4504,6 +4504,56 @@
         "capacities": [
           "strength",
           "balance",
+          "recovery-capacity"
+        ]
+      }
+    },
+    {
+      "id": 121,
+      "stable_id": "beyond100-121",
+      "series": "超越百岁",
+      "title": "小腿练酸了，脚跟后面那条筋也练到了吗？",
+      "content_date": "2026-12-02",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？.md",
+      "summary_path": "platforms/wechat/articles/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？_公众号摘要.md",
+      "summary": "小腿酸胀反映的是肌肉疲劳，不能直接量出跟腱受到的刺激。把外部负荷、提踵幅度、动作速度和受力时间分开看，才能判断训练是在堆酸感，还是在渐进提高跟腱承受力，也避免把疲劳误当成适应。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？_插图01_结构·小腿到脚跟的传力链.jpg",
+        "platforms/wechat/articles/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？_插图02_对照·相近酸感不等于相同腱负荷.jpg",
+        "platforms/wechat/articles/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？/20261202_第121篇_小腿练酸了，脚跟后面那条筋也练到了吗？_插图03_行动·从酸感转向机械变量.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "load-recovery",
+        "dimensions": [
+          "structure",
+          "function",
+          "rhythm"
+        ],
+        "decision_stages": [
+          "red-flags",
+          "foundation",
+          "movement",
+          "load",
+          "recovery",
+          "review"
+        ],
+        "body_regions": [
+          "foot-ankle"
+        ],
+        "movement_tasks": [
+          "standing",
+          "running",
+          "single-leg"
+        ],
+        "capacities": [
+          "strength",
+          "power",
           "recovery-capacity"
         ]
       }

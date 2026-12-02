@@ -2522,6 +2522,35 @@
         "balance",
         "recovery-capacity"
       ]
+    },
+    "121": {
+      "primary_category": "load-recovery",
+      "dimensions": [
+        "structure",
+        "function",
+        "rhythm"
+      ],
+      "decision_stages": [
+        "red-flags",
+        "foundation",
+        "movement",
+        "load",
+        "recovery",
+        "review"
+      ],
+      "body_regions": [
+        "foot-ankle"
+      ],
+      "movement_tasks": [
+        "standing",
+        "running",
+        "single-leg"
+      ],
+      "capacities": [
+        "strength",
+        "power",
+        "recovery-capacity"
+      ]
     }
   }
 }
