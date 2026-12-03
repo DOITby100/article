@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 94,
-  "last_content_date": "2026-12-02",
-  "content_revision": "8ec5845f2ca4731c2736ce27c1ee49c749484567de7184f3bbca0d9000c31c8f",
+  "article_count": 95,
+  "last_content_date": "2026-12-03",
+  "content_revision": "d6342bb9c849abf209604674425eded43b0ba54620d4296e658a5bfc17c9f3b2",
   "articles": [
     {
       "id": 22,
@@ -4554,6 +4554,58 @@
         "capacities": [
           "strength",
           "power",
+          "recovery-capacity"
+        ]
+      }
+    },
+    {
+      "id": 122,
+      "stable_id": "beyond100-122",
+      "series": "超越百岁",
+      "title": "练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？",
+      "content_date": "2026-12-03",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？.md",
+      "summary_path": "platforms/wechat/articles/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？_公众号摘要.md",
+      "summary": "腿弯举有力，不等于腘绳肌已经适应加速跑。看懂长肌位、快速伸长与传力时间这三个缺口，才能区分慢速力量和冲刺准备，并安排更有针对性的过渡，也知道哪些突发信号不该用再跑一次来验证。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？_插图01_机制·摆动末期到触地的任务切换.jpg",
+        "platforms/wechat/articles/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？_插图02_对照·慢速力量与加速跑的能力缺口.jpg",
+        "platforms/wechat/articles/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？/20261203_第122篇_练腿没事，跑步一加速，大腿后侧为什么容易被拉伤？_插图03_行动·力量成绩不能替代冲刺准备.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "method-judgment",
+        "dimensions": [
+          "structure",
+          "function",
+          "rhythm"
+        ],
+        "decision_stages": [
+          "red-flags",
+          "foundation",
+          "movement",
+          "load",
+          "recovery",
+          "review"
+        ],
+        "body_regions": [
+          "pelvis-hip",
+          "knee"
+        ],
+        "movement_tasks": [
+          "running",
+          "single-leg"
+        ],
+        "capacities": [
+          "strength",
+          "speed",
+          "power",
+          "coordination",
           "recovery-capacity"
         ]
       }
