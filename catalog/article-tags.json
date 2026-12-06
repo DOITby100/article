@@ -2582,6 +2582,32 @@
         "coordination",
         "recovery-capacity"
       ]
+    },
+    "125": {
+      "primary_category": "movement-patterns",
+      "dimensions": [
+        "function",
+        "rhythm"
+      ],
+      "decision_stages": [
+        "movement",
+        "load",
+        "review"
+      ],
+      "body_regions": [
+        "pelvis-hip",
+        "knee",
+        "foot-ankle",
+        "whole-body"
+      ],
+      "movement_tasks": [
+        "squat"
+      ],
+      "capacities": [
+        "strength",
+        "power",
+        "coordination"
+      ]
     }
   }
 }

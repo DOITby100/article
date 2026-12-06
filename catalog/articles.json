@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 95,
-  "last_content_date": "2026-12-03",
-  "content_revision": "4fa29c049f39d816cc807ae0aeca13f8f611af37d421ddcd8ab7601410840899",
+  "article_count": 96,
+  "last_content_date": "2026-12-06",
+  "content_revision": "cf6cf27041879c69b73c14db5cce7b272f8770f9ab94a86765498476c8f0404e",
   "articles": [
     {
       "id": 22,
@@ -4607,6 +4607,53 @@
           "power",
           "coordination",
           "recovery-capacity"
+        ]
+      }
+    },
+    {
+      "id": 125,
+      "stable_id": "beyond100-125",
+      "series": "超越百岁",
+      "title": "同样的重量，为什么蹲到底停一下，再起身更费劲？",
+      "content_date": "2026-12-06",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？.md",
+      "summary_path": "platforms/wechat/articles/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？_公众号摘要.md",
+      "summary": "同样重量的停顿蹲更费劲，不是重量变了，而是下降到起身的连续优势被削弱。把深度、底部支撑和起身意图固定下来，才能分清自己更依赖快速反向，还是更需要补足从近静止位置产力的能力。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？_插图01_核心概念·连续反向与底部停顿.jpg",
+        "platforms/wechat/articles/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？_插图02_机制·停顿削弱连续增益.jpg",
+        "platforms/wechat/articles/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？/20261206_第125篇_同样的重量，为什么蹲到底停一下，再起身更费劲？_插图03_对照·怎样比较两种蹲法.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "movement-patterns",
+        "dimensions": [
+          "function",
+          "rhythm"
+        ],
+        "decision_stages": [
+          "movement",
+          "load",
+          "review"
+        ],
+        "body_regions": [
+          "pelvis-hip",
+          "knee",
+          "foot-ankle",
+          "whole-body"
+        ],
+        "movement_tasks": [
+          "squat"
+        ],
+        "capacities": [
+          "strength",
+          "power",
+          "coordination"
         ]
       }
     }
