@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 96,
-  "last_content_date": "2026-12-06",
-  "content_revision": "cf6cf27041879c69b73c14db5cce7b272f8770f9ab94a86765498476c8f0404e",
+  "article_count": 97,
+  "last_content_date": "2026-12-09",
+  "content_revision": "4cbaf4874be8e4cb63c3897afd8a52c2d040828b2f6227c77441b84d1d4d03a9",
   "articles": [
     {
       "id": 22,
@@ -4653,6 +4653,50 @@
         "capacities": [
           "strength",
           "power",
+          "coordination"
+        ]
+      }
+    },
+    {
+      "id": 128,
+      "stable_id": "beyond100-128",
+      "series": "超越百岁",
+      "title": "肌肉发出来的力，是怎么传到骨头上的？",
+      "content_date": "2026-12-09",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？.md",
+      "summary_path": "platforms/wechat/articles/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？_公众号摘要.md",
+      "summary": "重量相同，不代表肌肉发出的力会沿着相同路径抵达骨头。肌内结缔组织、腱膜、肌腱与骨附着处共同完成传力；比较动作变式时，还要固定速度和活动范围，分清关节角度改变了长度、力臂还是支撑条件。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？_插图01_核心概念·肌纤维到骨头的传力路径.jpg",
+        "platforms/wechat/articles/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？_插图02_机制·连接处与骨附着处分散压力.jpg",
+        "platforms/wechat/articles/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？/20261209_第128篇_肌肉发出来的力，是怎么传到骨头上的？_插图03_对照·关节角度改变长度与力臂.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "body-regions",
+        "dimensions": [
+          "structure",
+          "function"
+        ],
+        "decision_stages": [
+          "movement",
+          "load",
+          "review"
+        ],
+        "body_regions": [
+          "shoulder-upper-limb",
+          "whole-body"
+        ],
+        "movement_tasks": [
+          "pull"
+        ],
+        "capacities": [
+          "strength",
           "coordination"
         ]
       }

@@ -2608,6 +2608,29 @@
         "power",
         "coordination"
       ]
+    },
+    "128": {
+      "primary_category": "body-regions",
+      "dimensions": [
+        "structure",
+        "function"
+      ],
+      "decision_stages": [
+        "movement",
+        "load",
+        "review"
+      ],
+      "body_regions": [
+        "shoulder-upper-limb",
+        "whole-body"
+      ],
+      "movement_tasks": [
+        "pull"
+      ],
+      "capacities": [
+        "strength",
+        "coordination"
+      ]
     }
   }
 }
