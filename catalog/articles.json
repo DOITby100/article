@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 97,
-  "last_content_date": "2026-12-09",
-  "content_revision": "4cbaf4874be8e4cb63c3897afd8a52c2d040828b2f6227c77441b84d1d4d03a9",
+  "article_count": 98,
+  "last_content_date": "2026-12-10",
+  "content_revision": "120adbbef238acce7638aef06146799d149a8de2b272e07c03e0a0442a1bae42",
   "articles": [
     {
       "id": 22,
@@ -4698,6 +4698,53 @@
         "capacities": [
           "strength",
           "coordination"
+        ]
+      }
+    },
+    {
+      "id": 129,
+      "stable_id": "beyond100-129",
+      "series": "超越百岁",
+      "title": "换了一个没练过的动作，为什么重量更轻，第二天却更酸？",
+      "content_date": "2026-12-10",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？.md",
+      "summary_path": "platforms/wechat/articles/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？_公众号摘要.md",
+      "summary": "换了新动作后更酸，不一定是重量更大，而可能是肌肉在更长位置承受了陌生的离心负荷。把外部重量、动作熟悉度和功能恢复分开看，才不会用酸痛误判训练强度与效果。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？_插图01_对照·重量与陌生负荷是两条线.jpg",
+        "platforms/wechat/articles/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？_插图02_机制·陌生离心负荷后的延迟反应.jpg",
+        "platforms/wechat/articles/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？/20261210_第129篇_换了一个没练过的动作，为什么重量更轻，第二天却更酸？_插图03_总结·首次与重复暴露的恢复差别.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "load-recovery",
+        "dimensions": [
+          "function",
+          "rhythm"
+        ],
+        "decision_stages": [
+          "movement",
+          "load",
+          "recovery",
+          "review"
+        ],
+        "body_regions": [
+          "pelvis-hip",
+          "knee"
+        ],
+        "movement_tasks": [
+          "single-leg",
+          "squat"
+        ],
+        "capacities": [
+          "strength",
+          "coordination",
+          "recovery-capacity"
         ]
       }
     }

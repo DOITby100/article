@@ -2631,6 +2631,32 @@
         "strength",
         "coordination"
       ]
+    },
+    "129": {
+      "primary_category": "load-recovery",
+      "dimensions": [
+        "function",
+        "rhythm"
+      ],
+      "decision_stages": [
+        "movement",
+        "load",
+        "recovery",
+        "review"
+      ],
+      "body_regions": [
+        "pelvis-hip",
+        "knee"
+      ],
+      "movement_tasks": [
+        "single-leg",
+        "squat"
+      ],
+      "capacities": [
+        "strength",
+        "coordination",
+        "recovery-capacity"
+      ]
     }
   }
 }
