@@ -2657,6 +2657,33 @@
         "coordination",
         "recovery-capacity"
       ]
+    },
+    "130": {
+      "primary_category": "method-judgment",
+      "dimensions": [
+        "structure",
+        "function",
+        "rhythm"
+      ],
+      "decision_stages": [
+        "red-flags",
+        "movement",
+        "load",
+        "review"
+      ],
+      "body_regions": [
+        "foot-ankle"
+      ],
+      "movement_tasks": [
+        "walking",
+        "single-leg"
+      ],
+      "capacities": [
+        "strength",
+        "mobility",
+        "coordination",
+        "recovery-capacity"
+      ]
     }
   }
 }

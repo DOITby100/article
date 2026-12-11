@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 98,
-  "last_content_date": "2026-12-10",
-  "content_revision": "120adbbef238acce7638aef06146799d149a8de2b272e07c03e0a0442a1bae42",
+  "article_count": 99,
+  "last_content_date": "2026-12-11",
+  "content_revision": "e8a9126b35452bbc8926954ddf4c2d8a031b6a40eba3e9019fcd662d61ce8c56",
   "articles": [
     {
       "id": 22,
@@ -4743,6 +4743,54 @@
         ],
         "capacities": [
           "strength",
+          "coordination",
+          "recovery-capacity"
+        ]
+      }
+    },
+    {
+      "id": 130,
+      "stable_id": "beyond100-130",
+      "series": "超越百岁",
+      "title": "走平路没事，一上坡脚跟后面就疼，评估会看什么？",
+      "content_date": "2026-12-11",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？.md",
+      "summary_path": "platforms/wechat/articles/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？_公众号摘要.md",
+      "summary": "平地不痛、上坡脚跟后痛，不能只凭坡度或位置判断跟腱是否受伤。评估会把疼痛落点、出现步相、踝背屈与推蹬需求放进同一比较，分清止点受压、承载不足及其他后踝问题。这样才知道该观察哪种受力关系，而不是反复试坡。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？_插图01_机制·上坡一步中的拉力与止点压迫.jpg",
+        "platforms/wechat/articles/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？_插图02_概念·位置、步相与承载三组坐标.jpg",
+        "platforms/wechat/articles/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？/20261211_第130篇_走平路没事，一上坡脚跟后面就疼，评估会看什么？_插图03_路径·三种疼痛组合的评估方向.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "method-judgment",
+        "dimensions": [
+          "structure",
+          "function",
+          "rhythm"
+        ],
+        "decision_stages": [
+          "red-flags",
+          "movement",
+          "load",
+          "review"
+        ],
+        "body_regions": [
+          "foot-ankle"
+        ],
+        "movement_tasks": [
+          "walking",
+          "single-leg"
+        ],
+        "capacities": [
+          "strength",
+          "mobility",
           "coordination",
           "recovery-capacity"
         ]
