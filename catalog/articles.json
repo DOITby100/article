@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "series": "超越百岁",
-  "article_count": 99,
-  "last_content_date": "2026-12-11",
-  "content_revision": "e8a9126b35452bbc8926954ddf4c2d8a031b6a40eba3e9019fcd662d61ce8c56",
+  "article_count": 100,
+  "last_content_date": "2026-12-12",
+  "content_revision": "eb7b5ffcb8bf0f9250d435d90e752f7dd853185853175eee0b16c437753ec7bb",
   "articles": [
     {
       "id": 22,
@@ -4793,6 +4793,54 @@
           "mobility",
           "coordination",
           "recovery-capacity"
+        ]
+      }
+    },
+    {
+      "id": 131,
+      "stable_id": "beyond100-131",
+      "series": "超越百岁",
+      "title": "单脚站得稳，也可能接不住被绊的那一下",
+      "content_date": "2026-12-12",
+      "status": "final",
+      "platform": "wechat",
+      "article_path": "platforms/wechat/articles/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下.md",
+      "summary_path": "platforms/wechat/articles/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下_公众号摘要.md",
+      "summary": "单脚站得久，只说明身体能在现有支撑面里收住晃动，不能代表被绊时也能及时迈出保护步。看清失衡后卡在支撑腿调力、迈步脚落点还是落地后的减速，才能知道训练为什么不能只剩静态站立。",
+      "covers": {
+        "16比9": "platforms/wechat/articles/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下_封面_16比9.jpg",
+        "235比100": "platforms/wechat/articles/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下_封面_235比100.jpg"
+      },
+      "illustrations": [
+        "platforms/wechat/articles/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下_插图01_概念·守住支撑面与重建支撑面.jpg",
+        "platforms/wechat/articles/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下_插图02_机制·从信号到落脚的保护步链.jpg",
+        "platforms/wechat/articles/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下/20261212_第131篇_单脚站得稳，也可能接不住被绊的那一下_插图03_路径·保护步卡在哪一段.jpg"
+      ],
+      "taxonomy": {
+        "primary_category": "method-judgment",
+        "dimensions": [
+          "function",
+          "rhythm"
+        ],
+        "decision_stages": [
+          "red-flags",
+          "movement",
+          "load",
+          "review"
+        ],
+        "body_regions": [
+          "whole-body"
+        ],
+        "movement_tasks": [
+          "standing",
+          "walking",
+          "single-leg"
+        ],
+        "capacities": [
+          "speed",
+          "stability",
+          "balance",
+          "coordination"
         ]
       }
     }
